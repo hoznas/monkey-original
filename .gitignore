@@ -1,0 +1,5 @@
+# Ignore waiig_code_1.7 folder (user requested walig_code_17 — assuming this refers to existing `waiig_code_1.7`)
+waiig_code_1.7/
+
+# Ignore zip files
+*.zip

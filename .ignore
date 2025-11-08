@@ -1,0 +1,6 @@
+# Mirror of .gitignore per user request
+# Ignore waiig_code_1.7 folder (user wrote walig_code_17 — assuming this maps to `waiig_code_1.7`)
+waiig_code_1.7/
+
+# Ignore zip files
+*.zip
